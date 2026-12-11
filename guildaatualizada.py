@@ -1,3 +1,4 @@
+#Feito por Nicole
 from personagens import Personagem
 
 

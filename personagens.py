@@ -1,3 +1,4 @@
+#Feito por Caio
 class Personagem:
     def __init__(self, nome, vida, ataque):
         self.nome = nome

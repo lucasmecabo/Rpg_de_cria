@@ -1,3 +1,4 @@
+#Feito por Lucas
 def criar_guilda():
     guilda = Guilda("Lobos de Prata", 3)
 
